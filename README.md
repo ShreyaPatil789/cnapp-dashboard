@@ -2,6 +2,8 @@
 
 A React dashboard application built for the Frontend Trainee assignment. All categories and widgets are rendered dynamically from a JSON configuration, and state changes (adding, removing, and toggling widgets) are managed with Redux Toolkit and persisted in `localStorage`.
 
+**Live Demo:** https://cnapp-dashboard-two.vercel.app/
+
 ## Features
 
 - **Dynamic JSON-driven layout**: Categories (`CSPM`, `CWPP`, `Image`, `Ticket`) and their widgets are defined in `src/data/dashboardData.json`.
