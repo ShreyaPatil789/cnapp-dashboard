@@ -1,0 +1,118 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "shortName": "CSPM",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "text": "Summary of connected and unconnected cloud accounts.",
+          "visible": true,
+          "type": "donut",
+          "total": 2,
+          "totalLabel": "Total",
+          "chartData": [
+            { "label": "Connected", "value": 2, "color": "#5577ff" },
+            { "label": "Not Connected", "value": 2, "color": "#e1ebff" }
+          ]
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "text": "Risk breakdown across cloud account security checks.",
+          "visible": true,
+          "type": "donut",
+          "total": 9659,
+          "totalLabel": "Total",
+          "chartData": [
+            { "label": "Failed", "value": 1689, "color": "#b91c1c" },
+            { "label": "Warning", "value": 681, "color": "#facc15" },
+            { "label": "Not available", "value": 36, "color": "#cbd5e1" },
+            { "label": "Passed", "value": 7253, "color": "#16a34a" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard:",
+      "shortName": "CWPP",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "text": "No Graph data available!",
+          "visible": true,
+          "type": "empty"
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "text": "No Graph data available!",
+          "visible": true,
+          "type": "empty"
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "name": "Registry Scan",
+      "shortName": "Image",
+      "widgets": [
+        {
+          "id": "image-risk-assessment",
+          "name": "Image Risk Assessment",
+          "text": "Total vulnerabilities found across scanned container images.",
+          "visible": true,
+          "type": "stacked-bar",
+          "total": 1470,
+          "totalLabel": "Total Vulnerabilities",
+          "chartData": [
+            { "label": "Critical", "value": 9, "color": "#6f0c0c" },
+            { "label": "High", "value": 150, "color": "#c93b1a" },
+            { "label": "Medium", "value": 611, "color": "#eb9c26" },
+            { "label": "Low", "value": 700, "color": "#f2cf4e" }
+          ]
+        },
+        {
+          "id": "image-security-issues",
+          "name": "Image Security Issues",
+          "text": "Summary of security issues identified in registry images.",
+          "visible": true,
+          "type": "stacked-bar",
+          "total": 2,
+          "totalLabel": "Total Images",
+          "chartData": [
+            { "label": "Critical", "value": 2, "color": "#6f0c0c" },
+            { "label": "High", "value": 2, "color": "#c93b1a" },
+            { "label": "Medium", "value": 1, "color": "#eb9c26" },
+            { "label": "Low", "value": 1, "color": "#e5e7eb" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ticket",
+      "name": "Ticket",
+      "shortName": "Ticket",
+      "widgets": [
+        {
+          "id": "open-tickets",
+          "name": "Open Security Tickets",
+          "text": "14 open security remediation tickets currently assigned to engineering.",
+          "visible": false,
+          "type": "text"
+        },
+        {
+          "id": "resolved-tickets",
+          "name": "Resolved Tickets",
+          "text": "38 tickets resolved in the last 7 days across production clusters.",
+          "visible": false,
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
